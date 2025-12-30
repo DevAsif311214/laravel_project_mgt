@@ -1,0 +1,38 @@
+@import '../../../../vendor/filament/filament/resources/css/theme.css';
+
+@source '../../../../app/Filament/**/*';
+@source '../../../../resources/views/filament/**/*';
+
+.fi-topbar {
+    background-color: #45556c
+}
+
+.fi-sidebar {
+    background-color: #45556c
+}
+
+.fi-sidebar-item-label,
+.fi-sidebar-item-icon {
+    color: #e5e7eb;
+}
+
+.fi-sidebar-group-label,
+.fi-sidebar-group-btn .fi-icon {
+    color: #e5e7eb;
+}
+
+.fi-sidebar-item.fi-active>.fi-sidebar-item-btn {
+    background-color: oklch(0.48 0.04 255.38);
+}
+
+.fi-sidebar-item.fi-sidebar-item-has-url>.fi-sidebar-item-btn:hover {
+    background-color: oklch(0.48 0.04 255.38);
+}
+
+.fi-logo {
+    color: #e5e7eb;
+}
+
+.fi-icon-btn {
+    color: #e5e7eb;
+}
